@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> About me </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Science+Gothic:wght@300..700&display=swap" rel="stylesheet">
+
+    <style>
+        .science-gothic-uniquifier {
+            font-family: "Science Gothic", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-variation-settings:
+                "slnt" 0,
+                "wdth" 100,
+                "CTRS" 0;
+        }
+    </style>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" 
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" 
+        crossorigin="anonymous" 
+        referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="shortcut icon" href="images/logo-white.png" type="x-icon"/>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+             <div class="logo">
+                <a href="index.html" id="logo-link">
+                    <img src="images/logo.png" alt="logo">
+                    
+                </a>
+                <audio id="ribit" src="audio/ribit_ribit.mp3" preload="auto"></audio>
+            </div>
+
+
+            <div class="main-menu">
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    
+                    <li>
+                        <a href="people.html">People</a>
+                    </li>
+                    <li>
+                        <a class="btn btn-light" href="about_me.html">
+                            <i class="fas fa-user"></i> About me
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <!-- Hamburguer button (for the mobile phone version)-->
+            <button id ="hamburger-button" class="hamburger-button">
+                <div class="hamburger-line"></div>
+                <div class="hamburger-line"></div>
+                <div class="hamburger-line"></div>
+            </button>
+            <div class="mobile-menu">
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                  
+                    <li>
+                        <a href="people.html">People</a>
+                    </li>
+                    <li>
+                        <a class="btn btn-light" href="about_me.html">
+                            <i class="fas fa-user"></i> About me
+                        </a>
+                    </li>
+                </ul>
+
+            
+            </div>   
+        </div>
+    </nav>
+
+    <h1> <center> About me: A video from Finnish 1 course <3 </center> </h1>
+        <!-- Testimonials-->
+        <section class="testimonials bg-primary">
+            <div class="container">
+                <h3 class="testimonials-heading text-xl">
+                
+
+                </h3>
+
+                <div class="testimonials-grid">
+
+                    <div class="card">
+
+                        <p>
+                          During my mobility I attended the course "Finnish 1" because 
+                          I wanted to learn a bit of the language so I would be able to use
+                          it in the daily life. (I only use moi and kiitos lmao). As part of the
+                          final grade I had to prepare a presentation about myself, using the 
+                          vocabulary learnt along the course. <br><br>
+
+                          My dearest wife Juliette Duprez, who proposed in Saariselkä in a beautiful
+                          church and we are moving to Germany so we can be a happy lesbian couple, recorded 
+                          me. I got a perfect grade :) The teacher told me that it was one of the best. <br> <br>
+                          
+                          I believe that the video covers the most important facts about myself. 
+                        </p>
+
+
+                    </div>
+
+                    
+                </div>
+
+            </div>
+       </section>
+
+       <!-- Video section: -->
+        <section class="video bg-light">
+            <div class="container-sm">
+
+                <div class="video-content">
+                    <video controls class="video-preview" poster="images/video-preview2.png" style="width: 100%; max-width: 700px; border-radius: 10px;">
+                        <source src="images/presentación_finés.mp4" type="video/mp4">
+                    </video>
+                                                
+                </div>
+            </div>
+        </section>
+
+    </body>
+
+    <script src="js/main.js"></script>
+
+</html>
