@@ -7,7 +7,7 @@ Static website built with HTML, CSS, and JavaScript to document my Erasmus excha
 - **Author:** Isabel Guisado Huertas 004084543
 - **Learning Diary:** https://github.com/Ipsabel/Front-End-Course/blob/main/Guisado_Isabel_004084543_Learning_Diary.pdf
 - **Project:** https://front-end-course-vkt1.netlify.app/index.html
-- **Demo Video:** [Link or file containing the video of the project running]
+- **Demo Video:** https://drive.google.com/file/d/1bRI0qRT3VNUZ6TIqx8Y2Scy6wRAhRUIs/view?usp=sharing
 
 ## Project Structure
 
